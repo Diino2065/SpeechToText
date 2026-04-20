@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TextToSpeech</string>
+    <string name="hint_enter_text">Enter text here</string>
+    <string name="speak">Speak</string>
+    <string name="speak_to_text">Speech to Text</string>
+    <string name="listening">Listening…</string>
+    <string name="tts_init_failed">Initialization failed</string>
+    <string name="tts_not_ready">Text to speech is not ready</string>
+    <string name="enter_text_to_speak">Please enter text to speak</string>
+    <string name="language_not_supported">Language not supported</string>
+    <string name="speech_to_text_unavailable">Speech recognition is not available</string>
+    <string name="record_audio_denied">Microphone permission is required for speech to text</string>
+    <string name="no_speech_recognized">No speech recognized</string>
+    <string name="speech_error">Speech recognition error: %1$d</string>
+    <string name="language_english_us">English (US)</string>
+    <string name="language_english_uk">English (UK)</string>
+    <string name="language_spanish">Spanish</string>
+    <string name="language_french">French</string>
+    <string name="language_german">German</string>
+</resources>
